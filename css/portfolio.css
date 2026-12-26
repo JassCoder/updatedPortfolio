@@ -1259,3 +1259,84 @@ nav a[aria-current="page"]:after {
     margin-top:30px
   }
 }
+
+/* Code projects and the GitHub list. */
+.project .stack {
+  margin-top:8px;
+  font-family:var(--mono);
+  color:var(--ink)
+}
+.project-image img {
+  object-position:top
+}
+.project-image img[src$=".svg"] {
+  object-position:center
+}
+.repo-list {
+  list-style:none;
+  margin:34px 0 30px;
+  padding:0;
+  border-top:1px solid var(--line)
+}
+.repo-list a {
+  display:grid;
+  grid-template-columns:1.1fr 2fr 1.1fr 20px;
+  gap:24px;
+  align-items:baseline;
+  padding:20px 0;
+  border-bottom:1px solid var(--line)
+}
+.repo-list h3 {
+  font-size:20px;
+  transition:color .2s
+}
+.repo-list a:hover h3 {
+  color:var(--orange)
+}
+.repo-list p {
+  font-size:14px
+}
+.repo-list span {
+  font:12px var(--mono)
+}
+/* Readable sizes for text that carries information. */
+.project p,.job p,.approach-copy p,.tools p {
+  font-size:14px
+}
+.approach-copy .lead {
+  font-size:21px
+}
+.project .stack,.project-meta,.job>.eyebrow,.company,.filters button,.contact-bottom {
+  font-size:12px
+}
+.eyebrow,.small-note,.hero-kicker,.hero-location,.showreel,.footer {
+  font-size:11px
+}
+@media(max-width:700px) {
+  .work-heading,.filters {
+    max-width:100%
+  }
+  .filters {
+    flex-wrap:wrap
+  }
+  .filters button {
+    min-height:40px
+  }
+  .hero-kicker {
+    white-space:normal
+  }
+  .repo-list a {
+    grid-template-columns:1fr 20px;
+    gap:6px 16px
+  }
+  .repo-list h3 {
+    grid-column:1
+  }
+  .repo-list p,.repo-list span {
+    grid-column:1
+  }
+  .repo-list span:last-child {
+    grid-column:2;
+    grid-row:1
+  }
+}

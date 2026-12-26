@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Explore animation and layout showreels alongside interactive frontend projects by Jaspreet Singh.">
+<meta name="description" content="Software, data, web and animation projects by Jaspreet Singh, from C and Python to VFX showreels.">
 <meta name="theme-color" content="#f5f3ed">
 <title>Selected work — Jaspreet Singh</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -35,7 +35,7 @@
 <span class="eyebrow">THE COLLECTION / ART & TECHNOLOGY</span>
 <h1>Curiosity,<br>put to <em>work.</em>
 </h1>
-<p>From cinematic frames to browser windows. A collection of things I’ve made, explored, and brought to life.</p>
+<p>From C and data pipelines to cinematic frames. A collection of things I’ve made, explored, and brought to life.</p>
 </section>
 <section class="section work" id="work">
 <div class="section-top">
@@ -47,6 +47,7 @@
 </h2>
 <div class="filters" role="group" aria-label="Filter work">
 <button class="active" data-filter="all" aria-pressed="true">All work</button>
+<button data-filter="code" aria-pressed="false">Code & data</button>
 <button data-filter="vfx" aria-pressed="false">VFX & animation</button>
 <button data-filter="web" aria-pressed="false">Web & interactive</button>
 </div>
@@ -54,6 +55,62 @@
 <p class="sr-only" id="filter-status" role="status">
 </p>
 <div class="project-grid">
+<article class="project" data-category="code">
+<a href="https://github.com/JassCoder/data_city_hackathon" aria-label="View SkyRoute Warsaw on GitHub">
+<div class="project-image">
+<img src="projects/pic/skyroute.svg" alt="Map of Warsaw with two calculated drone routes: one following the Vistula river, one taking the shortest path" loading="lazy">
+</div>
+<div class="project-meta">
+<span>01 / HACKATHON, TEAM OF FIVE</span>
+<span>↗</span>
+</div>
+<h3>SkyRoute Warsaw</h3>
+<p>A drone route planner for the whole city: it avoids tall buildings and any loaded no-fly zones, then follows the river and parks. A planning prototype, not for real flights.</p>
+<p class="stack">Python · FastAPI · Angular · Leaflet</p>
+</a>
+</article>
+<article class="project" data-category="code">
+<a href="https://github.com/JassCoder/42_pushSwap" aria-label="View push_swap on GitHub">
+<div class="project-image">
+<img src="projects/pic/push-swap.svg" alt="Bar chart of average operations to sort 500 numbers: simple 32,557, medium 7,425, complex 5,765, adaptive 6,775" loading="lazy">
+</div>
+<div class="project-meta">
+<span>02 / 42 WARSAW, TEAM OF TWO</span>
+<span>↗</span>
+</div>
+<h3>push_swap</h3>
+<p>Sorting with two stacks and eleven allowed moves. I wrote the parsing, the radix strategy, the adaptive mode and the benchmark counting.</p>
+<p class="stack">C · Algorithms · Benchmarking</p>
+</a>
+</article>
+<article class="project" data-category="code">
+<a href="https://github.com/JassCoder/A-Maze-ing" aria-label="View A-Maze-ing on GitHub">
+<div class="project-image">
+<img src="projects/pic/a-maze-ing.svg" alt="A generated maze with the number 42 in its walls and the shortest path drawn through it" loading="lazy">
+</div>
+<div class="project-meta">
+<span>03 / 42 WARSAW, SOLO</span>
+<span>↗</span>
+</div>
+<h3>A-Maze-ing</h3>
+<p>A maze generator with two algorithms, a shortest-path solver and a 42 hidden in the walls. Typed, tested and packaged for pip.</p>
+<p class="stack">Python · Graph search · pytest</p>
+</a>
+</article>
+<article class="project" data-category="code">
+<a href="https://github.com/JassCoder/data-engineering-portfolio" aria-label="View Delivery data pipeline on GitHub">
+<div class="project-image">
+<img src="projects/pic/delivery-pipeline.svg" alt="28 order rows checked: 24 kept, 4 rejected with a reason for each" loading="lazy">
+</div>
+<div class="project-meta">
+<span>04 / DATA ENGINEERING, IN PROGRESS</span>
+<span>↗</span>
+</div>
+<h3>Delivery data pipeline</h3>
+<p>Checks delivery orders from a CSV, reports why bad rows were rejected, and loads the clean ones into a database for SQL analysis.</p>
+<p class="stack">Python · SQL · SQLite</p>
+</a>
+</article>
 <article class="project" data-category="vfx">
 <a href="https://vimeo.com/960285098" aria-label="Watch Layout & cinematic storytelling">
 <div class="project-image">
@@ -68,37 +125,11 @@
 </div>
 </div>
 <div class="project-meta">
-<span>01 / LAYOUT REEL</span>
+<span>05 / LAYOUT REEL</span>
 <span>↗</span>
 </div>
 <h3>Layout & cinematic storytelling</h3>
 <p>Camera, composition, and the space between frames.</p>
-</a>
-</article>
-<article class="project" data-category="web">
-<a href="projects/ecommerce-vanilla/index.html" aria-label="Open E-commerce, from the ground up">
-<div class="project-image">
-<img src="projects/pic/e commerse.jpg" alt="E-commerce, from the ground up website preview" loading="lazy">
-</div>
-<div class="project-meta">
-<span>02 / WEB & INTERACTIVE</span>
-<span>↗</span>
-</div>
-<h3>E-commerce, from the ground up</h3>
-<p>A storefront built with vanilla JavaScript.</p>
-</a>
-</article>
-<article class="project" data-category="web">
-<a href="projects/Luxury Restaurant Landing Page/index.html" aria-label="Open A table worth booking">
-<div class="project-image">
-<img src="projects/pic/resturant page.jpg" alt="A table worth booking website preview" loading="lazy">
-</div>
-<div class="project-meta">
-<span>03 / WEB & INTERACTIVE</span>
-<span>↗</span>
-</div>
-<h3>A table worth booking</h3>
-<p>A restaurant landing page with an eye for atmosphere.</p>
 </a>
 </article>
 <article class="project" data-category="vfx">
@@ -115,11 +146,37 @@
 </div>
 </div>
 <div class="project-meta">
-<span>04 / ANIMATION & FX</span>
+<span>06 / ANIMATION & FX</span>
 <span>↗</span>
 </div>
 <h3>Motion, character & possibility</h3>
 <p>A collection of 3D animation and FX work.</p>
+</a>
+</article>
+<article class="project" data-category="web">
+<a href="projects/ecommerce-vanilla/index.html" aria-label="Open E-commerce, from the ground up">
+<div class="project-image">
+<img src="projects/pic/e commerse.jpg" alt="E-commerce, from the ground up website preview" loading="lazy">
+</div>
+<div class="project-meta">
+<span>07 / WEB & INTERACTIVE</span>
+<span>↗</span>
+</div>
+<h3>E-commerce, from the ground up</h3>
+<p>A storefront built with vanilla JavaScript.</p>
+</a>
+</article>
+<article class="project" data-category="web">
+<a href="projects/Luxury Restaurant Landing Page/index.html" aria-label="Open A table worth booking">
+<div class="project-image">
+<img src="projects/pic/resturant page.jpg" alt="A table worth booking website preview" loading="lazy">
+</div>
+<div class="project-meta">
+<span>08 / WEB & INTERACTIVE</span>
+<span>↗</span>
+</div>
+<h3>A table worth booking</h3>
+<p>A restaurant landing page with an eye for atmosphere.</p>
 </a>
 </article>
 <article class="project" data-category="web">
@@ -128,7 +185,7 @@
 <img src="projects/pic/weather app.jpg" alt="Weather, at a glance website preview" loading="lazy">
 </div>
 <div class="project-meta">
-<span>05 / WEB & INTERACTIVE</span>
+<span>09 / WEB & INTERACTIVE</span>
 <span>↗</span>
 </div>
 <h3>Weather, at a glance</h3>
@@ -141,7 +198,7 @@
 <img src="projects/pic/dice game.jpg" alt="Small games. Real interactions. website preview" loading="lazy">
 </div>
 <div class="project-meta">
-<span>06 / WEB & INTERACTIVE</span>
+<span>10 / WEB & INTERACTIVE</span>
 <span>↗</span>
 </div>
 <h3>Small games. Real interactions.</h3>
@@ -154,7 +211,7 @@
 <img src="projects/pic/guess my number.jpg" alt="Guess my number website preview" loading="lazy">
 </div>
 <div class="project-meta">
-<span>07 / WEB & INTERACTIVE</span>
+<span>11 / WEB & INTERACTIVE</span>
 <span>↗</span>
 </div>
 <h3>Guess my number</h3>
@@ -167,7 +224,7 @@
 <img src="projects/pic/pricing page.jpg" alt="Making the options clear website preview" loading="lazy">
 </div>
 <div class="project-meta">
-<span>08 / WEB & INTERACTIVE</span>
+<span>12 / WEB & INTERACTIVE</span>
 <span>↗</span>
 </div>
 <h3>Making the options clear</h3>
@@ -180,8 +237,27 @@
 <span class="eyebrow">A CONTINUALLY EVOLVING PRACTICE</span>
 </div>
 </section>
+<section class="section more-code" id="more-code">
+<div class="section-top">
+<span class="eyebrow">02 / ON GITHUB</span>
+</div>
+<h2>More <em>code.</em></h2>
+<ul class="repo-list">
+<li><a href="https://github.com/JassCoder/meetr"><h3>Meetr</h3><p>Prototype for comparing European degree programmes, with an AI assistant</p><span>TypeScript · React · Express</span><span aria-hidden="true">↗</span></a></li>
+<li><a href="https://github.com/JassCoder/RULE_FINTECH"><h3>Fintech sign-in flow</h3><p>Sign-up, email verification, login and password reset, front to back</p><span>React · Express · MongoDB</span><span aria-hidden="true">↗</span></a></li>
+<li><a href="https://github.com/JassCoder/42_libft"><h3>libft</h3><p>Standard C library functions rebuilt from scratch, plus linked lists</p><span>C</span><span aria-hidden="true">↗</span></a></li>
+<li><a href="https://github.com/JassCoder/42_printf"><h3>ft_printf</h3><p>printf, recoded with variadic functions</p><span>C</span><span aria-hidden="true">↗</span></a></li>
+<li><a href="https://github.com/JassCoder/42_get_next_line"><h3>get_next_line</h3><p>Reads a file one line at a time, whatever the buffer size</p><span>C</span><span aria-hidden="true">↗</span></a></li>
+<li><a href="https://github.com/JassCoder/42_python_modules"><h3>Python modules</h3><p>Exercises in OOP, exceptions, file handling and packages</p><span>Python</span><span aria-hidden="true">↗</span></a></li>
+<li><a href="https://github.com/JassCoder/ai_discovery_piscine"><h3>AI Discovery Piscine</h3><p>Puzzle solver, expert system, weather bot and genetic algorithms</p><span>Python</span><span aria-hidden="true">↗</span></a></li>
+<li><a href="https://github.com/JassCoder/INSTALLER"><h3>ComfyUI node installer</h3><p>Small desktop tool for installing ComfyUI custom nodes</p><span>Python · Tkinter</span><span aria-hidden="true">↗</span></a></li>
+<li><a href="https://github.com/JassCoder/leetcode"><h3>LeetCode</h3><p>Solutions to coding-interview problems</p><span>C</span><span aria-hidden="true">↗</span></a></li>
+<li><a href="https://github.com/JassCoder/42_codexion"><h3>Codexion</h3><p>Threads sharing limited resources without starving. Just started</p><span>C · pthreads</span><span aria-hidden="true">↗</span></a></li>
+</ul>
+<a class="text-link" href="https://github.com/JassCoder?tab=repositories">See every repository ↗</a>
+</section>
 <section class="contact-band">
-<span class="eyebrow">04 / WHAT’S NEXT?</span>
+<span class="eyebrow">03 / WHAT’S NEXT?</span>
 <div class="contact-heading">
 <h2>Good things start<br>with a <em>conversation.</em>
 </h2>
@@ -191,7 +267,7 @@
 <a href="mailto:sainijaspreet1999@gmail.com">sainijaspreet1999@gmail.com ↗</a>
 <div>
 <a href="https://github.com/JassCoder">GitHub ↗</a>
-<a href="https://www.linkedin.com/in/jaspretsinghanimator">LinkedIn ↗</a>
+<a href="https://www.linkedin.com/in/jaspreetsinghdevdesigner">LinkedIn ↗</a>
 <a href="https://linktr.ee/jaspreetsingh_">Elsewhere ↗</a>
 </div>
 </div>

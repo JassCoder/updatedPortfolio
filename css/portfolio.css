@@ -1340,3 +1340,91 @@ nav a[aria-current="page"]:after {
     grid-row:1
   }
 }
+
+/* Data-first opening. */
+.hero-copy>p {
+  max-width:430px
+}
+.data-fig {
+  display:block
+}
+.data-fig .orbit-caption,.data-fig .orbit-bottom {
+  font-size:11px
+}
+.data-fig svg {
+  overflow:visible;
+  margin:14px 0 6px;
+  max-height:none;
+  font:15px var(--mono);
+  fill:var(--ink)
+}
+.data-fig .big {
+  font:italic 42px 'Instrument Serif',Georgia,serif
+}
+.data-fig .out,.data-fig .bar {
+  fill:var(--orange)
+}
+.data-fig .sql {
+  fill:var(--muted)
+}
+.data-fig .rule {
+  stroke:var(--line)
+}
+.data-fig .bad {
+  fill:var(--orange)
+}
+.data-fig:hover .orbit-bottom span:last-child {
+  color:var(--orange)
+}
+.discipline-strip {
+  font-size:11px
+}
+@media(prefers-reduced-motion:no-preference) {
+  .data-fig .cell {
+    animation:cell-in .3s var(--d) ease both
+  }
+  .data-fig .bad {
+    animation:cell-in .3s var(--d) ease both,cell-bad .4s 1.4s ease both
+  }
+  .data-fig .bar {
+    transform-box:fill-box;
+    transform-origin:left;
+    animation:bar-in .6s var(--d) cubic-bezier(.2,.7,.2,1) both
+  }
+  .data-fig .num {
+    animation:cell-in .3s var(--d) ease both
+  }
+}
+@keyframes cell-in {
+  from {
+    opacity:0
+  }
+}
+@keyframes cell-bad {
+  from {
+    fill:var(--ink)
+  }
+}
+@keyframes bar-in {
+  from {
+    transform:scaleX(0)
+  }
+}
+@media(max-width:700px) {
+  .discipline-strip>span:last-child,.discipline-strip>i:last-of-type {
+    display:block
+  }
+}
+@media(min-width:701px) {
+  .hero {
+    column-gap:5%
+  }
+  .hero-copy>p {
+    max-width:min(430px,100%)
+  }
+}
+@media(min-width:701px) and (max-width:1000px) {
+  .hero h1 {
+    font-size:7.2vw
+  }
+}

@@ -1428,3 +1428,70 @@ nav a[aria-current="page"]:after {
     font-size:7.2vw
   }
 }
+
+/* Screen credits with official YouTube players. */
+.film-grid {
+  display:grid;
+  grid-template-columns:repeat(6,minmax(0,1fr));
+  gap:38px 24px;
+  margin-top:34px
+}
+.film {
+  grid-column:span 2
+}
+.film-grid.lead-two .film:nth-child(-n+2) {
+  grid-column:span 3
+}
+.film-frame {
+  position:relative;
+  aspect-ratio:16/9;
+  background:#29382f;
+  overflow:hidden
+}
+.film-frame iframe {
+  position:absolute;
+  inset:0;
+  width:100%;
+  height:100%;
+  border:0
+}
+.film-link {
+  position:absolute;
+  inset:0;
+  padding:22px;
+  display:flex;
+  flex-direction:column;
+  justify-content:space-between;
+  color:#f5f3ed
+}
+.film-link em {
+  font:italic 34px/1.05 'Instrument Serif',Georgia,serif
+}
+.film-link span {
+  font:12px var(--mono)
+}
+.film h3 {
+  font-size:20px;
+  margin:14px 0 4px
+}
+.film p {
+  font-size:14px;
+  line-height:1.5;
+  color:var(--muted)
+}
+.film .film-role {
+  color:var(--ink)
+}
+.on-screen .text-link {
+  margin-top:34px
+}
+@media(max-width:1000px) {
+  .film,.film-grid.lead-two .film:nth-child(-n+2) {
+    grid-column:span 3
+  }
+}
+@media(max-width:600px) {
+  .film,.film-grid.lead-two .film:nth-child(-n+2) {
+    grid-column:1/-1
+  }
+}
